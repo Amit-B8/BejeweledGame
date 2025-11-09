@@ -1,0 +1,3 @@
+C:/Users/abood/OneDrive/Desktop/ENGR2024/aboodhoo/homework/hw5/cmake-build-debug/CMakeFiles/Bejeweled.dir
+C:/Users/abood/OneDrive/Desktop/ENGR2024/aboodhoo/homework/hw5/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/abood/OneDrive/Desktop/ENGR2024/aboodhoo/homework/hw5/cmake-build-debug/CMakeFiles/rebuild_cache.dir
